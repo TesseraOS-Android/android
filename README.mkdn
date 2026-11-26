@@ -1,18 +1,41 @@
 # TesseraOS 16.0
 
-Android 16 custom ROM based on LineageOS 23.2 with a clean-room Windows Phone 8.1 Metro UI implementation and dynamic accent engine.
+TesseraOS is an Android 16 distribution based on LineageOS 23.2, designed around a Metro-inspired system interface, dynamic system-wide accent theming, and Selawik typography.
 
-## Sync
+## Requirements
+
+- Linux x86_64 host (Ubuntu 22.04 LTS or newer recommended)
+- Minimum 32 GB RAM (64 GB recommended for full builds)
+- Minimum 350 GB free disk space
+- `git`, `git-lfs`, and Google `repo`
+
+## Initializing the Repository
 
 ```bash
+mkdir tessera && cd tessera
 repo init -u https://github.com/TesseraOS-Android/android.git -b 16.0 --git-lfs
 repo sync -c --no-clone-bundle --optimized-fetch --prune
 ```
 
-## Build (Nothing Phone (1) - Spacewar)
+## Building
 
 ```bash
 source build/envsetup.sh
-lunch tessera_Spacewar-bp4a-userdebug
+lunch tessera_<device>-bp4a-userdebug
 mka bacon
 ```
+
+Replace `<device>` with a supported device codename (for example, `Spacewar`).
+
+## Supported Devices
+
+| Device | Codename | Branch | Status |
+| :--- | :--- | :--- | :--- |
+| Nothing Phone (1) | `Spacewar` | `16.0` | Active |
+
+## Credits
+
+- [Android Open Source Project (AOSP)](https://android.googlesource.com)
+- [LineageOS Project](https://github.com/LineageOS)
+- [TheMuppets](https://github.com/TheMuppets)
+- [Microsoft Selawik Font (MIT)](https://github.com/microsoft/Selawik)
