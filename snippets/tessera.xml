@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <remote name="tessera" fetch="https://github.com/BruxinCore" revision="refs/heads/16.0" />
+  <remote name="tessera" fetch="https://github.com/TesseraOS-Android" revision="refs/heads/16.0" />
   <remote name="themuppets" fetch="https://github.com/TheMuppets" revision="refs/heads/lineage-23.2" />
 
   <remove-project name="LineageOS/android_frameworks_base" />

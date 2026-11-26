@@ -5,7 +5,7 @@ Android 16 custom ROM based on LineageOS 23.2 with a clean-room Windows Phone 8.
 ## Sync
 
 ```bash
-repo init -u https://github.com/BruxinCore/android.git -b 16.0 --git-lfs
+repo init -u https://github.com/TesseraOS-Android/android.git -b 16.0 --git-lfs
 repo sync -c --no-clone-bundle --optimized-fetch --prune
 ```
 
